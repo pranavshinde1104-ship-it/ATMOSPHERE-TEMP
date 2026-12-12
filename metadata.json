@@ -1,0 +1,6 @@
+{
+  "name": "AirAware",
+  "description": "Understand, monitor, and predict air pollution with live AQI telemetry, health guidance, forecasts, source detection, school safety timelines, and carbon footprint insights.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
